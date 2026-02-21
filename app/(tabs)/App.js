@@ -1,5 +1,6 @@
-import React, { useState } from 'react';
-import {
+import { useState } from 'react';
+   
+import { 
   StyleSheet, 
   Text, 
   View, 
@@ -10,6 +11,87 @@ import {
   Platform, 
   Keyboard 
 } from 'react-native';
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#fff',
+  },
+  header: {
+    paddingTop: 20,
+    paddingBottom: 20,
+    backgroundColor: '#539adb',
+    alignItems: 'center',
+  },
+  title: {
+    fontSize: 24,
+    fontWeight: 'bold',
+    color: '#fff',
+  },
+  listContainer: {
+    paddingBottom: 20,
+  },
+  item: {
+    flexDirection: 'row',
+    padding: 15,
+    backgroundColor: '#8cb1e7',
+    borderBottomWidth: 1,
+    borderBottomColor: '#eee',
+    alignItems: 'center',
+    top:70,
+  },
+  square: {
+    width: 20,
+    height: 24,
+    backgroundColor: '#1e6780',
+    opacity: 0.4,
+    borderRadius: 5,
+    marginRight: 15,
+    top:8,
+
+  },
+  itemText: {
+    fontSize: 16,
+    color: '#f7ebeb',
+      top:8,
+  },
+  inputWrapper: {
+    width: '90%',
+    flexDirection: 'row',
+    justifyContent: 'space-around',
+    alignItems: 'center',
+    paddingHorizontal: 20,
+    paddingBottom: 20,
+  },
+  input: {
+    paddingVertical: 15,
+    paddingHorizontal: 15,
+    backgroundColor: '#FFF',
+    borderRadius: 80,
+    borderColor: '#C0C0C0',
+    borderWidth: 5,
+    width: '100%',
+    bottom:750,
+    
+
+  },
+  addWrapper: {
+    width: 60,
+    height: 60,
+    backgroundColor: '#FFF',
+    borderRadius: 60,
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderColor: '#C0C0C0',
+    borderWidth: 1,
+    bottom:750,
+  },
+  addText: {
+    fontSize: 30,
+    color: '#55CCF4',
+   
+  },
+});
 
 export default function App() {
   const [task, setTask] = useState('');
